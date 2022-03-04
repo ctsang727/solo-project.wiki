@@ -13,7 +13,7 @@
 * Logged in users can update and/or delete their businesses
 * All users can view business
 
-#4. Reviews
+# 4. Reviews
 * Logged in users can leave reviews for businesses
 * Logged in users can edit their reviews (and/or delete)
 * All users can see reviews 
